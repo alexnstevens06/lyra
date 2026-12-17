@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Lyra
+GenericName=Music Player
+Comment=YouTube Music, played natively
+Exec=lyra
+Icon=lyra
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=youtube;music;youtubemusic;
+StartupWMClass=lyra

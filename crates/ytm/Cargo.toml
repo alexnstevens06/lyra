@@ -1,0 +1,22 @@
+[package]
+name = "ytm"
+description = "YouTube Music metadata and audio-stream resolution"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+reqwest = { version = "0.13", features = ["json", "stream"] }
+rusty_ytdl = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "process", "rt-multi-thread", "time"] }
+tracing = "0.1"
+ytmapi-rs = "0.4"
+
+[lints]
+workspace = true

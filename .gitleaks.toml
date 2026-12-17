@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "YouTube publishes this InnerTube key inside the music.youtube.com web client. It is not a credential."
+regexTarget = "match"
+regexes = ['''AIzaSyC9XL3ZjWddXya6X74dJoCTL-WEYFDNX30''']
